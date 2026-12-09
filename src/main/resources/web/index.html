@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sangamam Bank | Banking Management System</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ========== Page header: logo + bank name ========== -->
+<header class="site-header">
+  <div class="brand">
+    <img src="img/logo.png" alt="Sangamam Bank logo" width="44" height="44">
+    <h1>SANGAMAN BANK</h1>
+  </div>
+  <span>Banking Management System</span>
+</header>
+
+<main class="layout">
+
+  <!-- ========== Left: passbook ========== -->
+  <section class="passbook">
+    <div class="lookup">
+      <input id="account-input" type="number" placeholder="Account number">
+      <button id="lookup-btn" type="button">Open passbook</button>
+    </div>
+
+    <div class="bank-card">
+      <div class="card-top">
+        <div class="chip-row">
+          <div class="chip"></div>
+          <svg class="nfc" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M7 8c2 2.5 2 5.5 0 8M11 5.5c3.5 4 3.5 9 0 13M15 3c5 5.5 5 12.5 0 18"/>
+          </svg>
+        </div>
+        <img class="card-logo" src="img/logo.png" alt="" width="36" height="36">
+      </div>
+
+      <div class="card-bottom">
+        <div class="label">Available balance</div>
+        <div class="balance" id="balance">₹0.00</div>
+        <div class="card-foot">
+          <span class="number" id="account-label">A/C ————</span>
+          <span class="brand-mini">SANGAMAN BANK</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel tape-panel">
+      <h2>Transaction tape</h2>
+      <ul class="tape" id="tape">
+        <li>Open a passbook to see activity</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ========== Right: actions ========== -->
+  <section class="panel actions">
+    <nav class="tabs" id="tabs"></nav>
+    <form class="action-form" id="form"></form>
+  </section>
+
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
